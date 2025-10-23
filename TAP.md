@@ -69,7 +69,7 @@ A ideia base é desenvolver uma página que servirá de portifólio para um prof
 Sabendo que, em um processo de recrutamento, o que geralmente é pedido é um portifólio.
 O portifólio serve para: demonstrar conhecimentos e habilidades técnicas, expor projetos autorais, carreira acadêmica e profissional.
 
-O presente projeto vem com o objetivo de criar um site em formato de Landing Page, servindo de portifólio. O anúncio será feito no LinkedIn, onde será possível, através do número de impressões e curtidas, ver a influência do site. Espera-se um retorno como sendo um aumento de 50% na visibilidade profissional do dono em um mês.
+O presente projeto vem com o objetivo de criar um site em formato de Landing Page, servindo de portifólio. A publicação será feito no LinkedIn, onde será possível, através do número de impressões e curtidas, ver a influência do site. Espera-se um retorno como sendo um aumento de 50% na visibilidade profissional do dono em um mês.
 
 ---
 
