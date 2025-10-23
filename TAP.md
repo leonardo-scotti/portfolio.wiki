@@ -58,11 +58,11 @@ A ideia base é desenvolver uma página que servirá de portifólio para um prof
 | <center>Marco</center> | <center>Data de previsão</center> |
 | :---: | :--------: |
 | Header | 23/10/2025 |
-| Section 1 | 23/10/2025 |
-| Section 2 | 23/10/2025 |
-| Section 3 | 23/10/2025 |
-| Footer | 23/10/2025 |
-| Deploy | 23/10/2025 |
+| Section 1 | 24/10/2025 |
+| Section 2 | 25/10/2025 |
+| Section 3 | 26/10/2025 |
+| Footer | 27/10/2025 |
+| Deploy | 28/10/2025 |
 ---
 
 # 3. Justificativa do Projeto
