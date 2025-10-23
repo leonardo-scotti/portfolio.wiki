@@ -54,10 +54,22 @@ A ideia base é desenvolver uma página que servirá de portifólio para um prof
 | Código | 1. Header<br> 2. Section 1<br> 3. Section 2<br> 4. Section 3<br> 5. Footer | 1. No Header haverá:<br> <ul><li>Nome do dono;</li> <li>Links de navegação;</li> <li>Descrição rápida.</li></ul> 2. Na Section 1 haverá:<br> <ul><li>Stacks técnicas e Habilidades.</li></ul> 3. Na Section 2 haverá:<br> <ul><li>Projetos (Sites/APIs).</li> </ul> 4. Na Section 3 haverá:<br> <ul><li>Experiências Profissionais;</li> <li>Cursos Extracurriculares;</li> <li>Formações.</li></ul> 5. No Footer haverá:<br> <ul><li>Contato (E-mail e celular).</li></ul>|
 | Deploy | Link da hospedagem | O deploy do presente projeto será feito usando o GitHub Pages, sendo gerado de forma automática pelo GitHub. |
 
+## 2.4 Marcos
+| <center>Marco</center> | <center>Data de previsão</center> |
+| :---: | :--------: |
+| Header | 23/10/2025 |
+| Section 1 | 23/10/2025 |
+| Section 2 | 23/10/2025 |
+| Section 3 | 23/10/2025 |
+| Footer | 23/10/2025 |
+| Deploy | 23/10/2025 |
 ---
 
 # 3. Justificativa do Projeto
+Sabendo que, em um processo de recrutamento, o que geralmente é pedido é um portifólio.
+O portifólio serve para: demonstrar conhecimentos e habilidades técnicas, expor projetos autorais, carreira acadêmica e profissional.
 
+O presente projeto vem com a premissa de criar um site em formato de Landing Page, servindo de portifólio. O anúncio será feito no LinkedIn, onde será possível, através do número de impressões e curtidas, ver a influência do site. Espera-se um retorno como sendo um aumento de 50% na visibilidade profissional do dono em um mês.
 ---
 
 # 4. Organização do Projeto
@@ -128,7 +140,7 @@ O custo do projeto será calculado com base no salário da mão de obra de desen
 
 | Quantidade | Posição | Valor/Hora |
 | :--------: | :-----: | :--------: |
-| 1 | Front-end | 31,77 |
+| 1 | Front-end | 21,75 |
 
 Considerando as premissas colocadas e o valor/hora definido para o desenvolvedor já podemos fazer o cálculo de quanto será o desenvolvimento do software no período determinado. A quantidade de horas total trabalhadas no projeto será de:
 
